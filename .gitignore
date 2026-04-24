@@ -1,0 +1,33 @@
+# LaTeX temporary files
+*.log
+*.aux
+*.lof
+*.lot
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+
+# PDF output
+*.pdf
+
+# Build directory
+build/
+dist/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Compiled Python files
+__pycache__/
+*.pyc
